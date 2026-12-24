@@ -1,13 +1,15 @@
 # Hi, I'm Ashar Jamil Khan 👋
 
-I'm a software development student at Aptech in Karachi, Pakistan. I build websites with HTML, CSS and JavaScript, and I'm learning React.
+I'm a software development student at Aptech in Karachi, Pakistan. I build websites with HTML, CSS and JavaScript.
 
 I'm looking for a **web development internship** and small freelance website projects.
 
 ## Skills
 
-- **Web:** HTML, CSS, JavaScript, JSON, Fetch
-- **Learning now:** React
+- **Web:** HTML, CSS, JavaScript (ES6)
+- **Data:** JSON, XML
+- **ES6 concepts:** `let` and `const`, arrow functions, template literals, Promises (`.then()` and `.catch()`)
+- **JavaScript basics:** functions, arrays and objects, array methods, DOM manipulation, events, Fetch
 - **Tools:** Git, GitHub, VS Code, Figma, Canva
 - **AI-assisted development**
 
@@ -18,7 +20,6 @@ I'm looking for a **web development internship** and small freelance website pro
 | [NEXORA](https://github.com/Asharjamil62/NEXORA) | Demo tech store with category filters and product pop-ups | HTML, CSS, JavaScript, JSON |
 | [CALUS](https://github.com/Asharjamil62/CALUS) | Browser calculator | HTML, CSS, JavaScript |
 | [SECTO Learning](https://secto-learning.github.io/) | Free cybersecurity learning site for beginners, in English and Urdu | HTML, CSS, JavaScript |
-| [Alpine Ascent](https://asharjamil62.github.io/alpine-ascent-accessories/) | Climbing accessories shop with a cart ([code and credits](https://github.com/Asharjamil62/alpine-ascent-accessories)) | React, Vite |
 | [Promises Demo](https://github.com/Asharjamil62/promises-js) | Order form that shows how JavaScript Promises work | HTML, CSS, JavaScript |
 
 ## Contact
